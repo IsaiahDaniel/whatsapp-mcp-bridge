@@ -1,0 +1,1 @@
+"""WhatsApp MCP bridge application."""
